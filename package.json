@@ -1,0 +1,15 @@
+{
+  "name": "login-page-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "predev": "kill-port 5000 5173 5174 5175",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "kill-port 5000 && npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "kill-port": "^2.0.1"
+  }
+}
